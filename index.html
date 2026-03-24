@@ -1,0 +1,1392 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gastrobar La Roca · El Ejido, Almería</title>
+<meta name="description" content="Gastrobar La Roca en El Ejido, Almería. Cocina de brasa y mercado, terraza y el mejor ambiente. 4.7 estrellas con más de 400 reseñas. Reserva tu mesa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Outfit:wght@200;300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+--white:      #FFFFFF;
+--off-white:  #F7FAFD;
+--sky-pale:   #EAF4FB;
+--sky:        #A8D4EE;
+--sky-mid:    #6DB8E0;
+--sky-deep:   #2F8BBF;
+--sky-dark:   #1A5F82;
+--ink:        #0D1F2D;
+--ink-soft:   #2C4A5E;
+--muted:      #7A9AAF;
+--muted-lt:   #B3CCDA;
+--rule:       rgba(47,139,191,0.15);
+--shadow:     0 12px 40px rgba(13,31,45,0.10);
+--shadow-lg:  0 24px 80px rgba(13,31,45,0.14);
+--shadow-xl:  0 32px 100px rgba(13,31,45,0.18);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+font-family: 'Outfit', sans-serif;
+font-weight: 300;
+background: var(--white);
+color: var(--ink);
+overflow-x: hidden;
+-webkit-font-smoothing: antialiased;
+}
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--off-white); }
+::-webkit-scrollbar-thumb { background: var(--sky-mid); border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: var(--sky-deep); }
+img { display: block; max-width: 100%; }
+a { text-decoration: none; color: inherit; }
+/* ── TYPE ── */
+.serif { font-family: 'Cormorant', serif; }
+h1,h2,h3 { font-family: 'Cormorant', serif; font-weight: 400; line-height: 1.05; }
+h1 { font-size: clamp(2.8rem, 8vw, 7rem); }
+h2 { font-size: clamp(1.8rem, 5vw, 3.6rem); }
+h3 { font-size: clamp(1.2rem, 3vw, 1.9rem); }
+p  { line-height: 1.75; color: var(--ink-soft); font-size: 0.95rem; }
+.label {
+font-size: 0.62rem;
+letter-spacing: 0.28em;
+text-transform: uppercase;
+color: var(--sky-deep);
+font-weight: 500;
+display: block;
+}
+/* ── BUTTONS ── */
+.btn {
+display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem;
+font-family: 'Outfit', sans-serif;
+font-size: 0.75rem; font-weight: 400;
+letter-spacing: 0.18em; text-transform: uppercase;
+padding: 0.95rem 2rem;
+border: none; cursor: pointer; border-radius: 2px;
+transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+white-space: nowrap;
+position: relative;
+overflow: hidden;
+}
+.btn::before {
+content: '';
+position: absolute;
+top: 0; left: -100%;
+width: 100%; height: 100%;
+background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+transition: left 0.5s ease;
+}
+.btn:hover::before { left: 100%; }
+.btn-primary { background: var(--sky-deep); color: var(--white); }
+.btn-primary:hover { background: var(--sky-dark); transform: translateY(-3px); box-shadow: 0 12px 40px rgba(47,139,191,0.4); }
+.btn-outline { background: transparent; color: var(--sky-deep); border: 1px solid var(--sky-mid); }
+.btn-outline:hover { background: var(--sky-pale); border-color: var(--sky-deep); transform: translateY(-3px); }
+.btn-white { background: var(--white); color: var(--ink); }
+.btn-white:hover { background: var(--sky-pale); transform: translateY(-3px); box-shadow: var(--shadow); }
+.btn-wa { background: #25D366; color: #fff; }
+.btn-wa:hover { background: #1cb857; transform: translateY(-3px); box-shadow: 0 12px 40px rgba(37,211,102,0.4); }
+/* ── NAV ── */
+nav {
+position: fixed; top: 0; left: 0; right: 0; z-index: 200;
+padding: 1.4rem 3rem;
+display: flex; align-items: center; justify-content: space-between;
+transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+nav.scrolled {
+background: rgba(255,255,255,0.98);
+backdrop-filter: blur(20px);
+padding: 1rem 3rem;
+border-bottom: 1px solid var(--rule);
+box-shadow: 0 4px 30px rgba(47,139,191,0.1);
+}
+.nav-logo {
+font-family: 'Cormorant', serif;
+font-size: 1.35rem; font-weight: 400;
+color: var(--white);
+letter-spacing: 0.04em;
+transition: all 0.4s ease;
+}
+nav.scrolled .nav-logo { color: var(--ink); }
+.nav-logo span { color: var(--sky); font-style: italic; }
+nav.scrolled .nav-logo span { color: var(--sky-deep); }
+.nav-links { display: flex; align-items: center; gap: 2.2rem; list-style: none; }
+.nav-links a {
+font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase;
+color: rgba(255,255,255,0.8); transition: all 0.3s; font-weight: 400;
+position: relative;
+}
+.nav-links a::after {
+content: '';
+position: absolute;
+bottom: -4px; left: 0;
+width: 0; height: 1px;
+background: var(--sky);
+transition: width 0.3s ease;
+}
+.nav-links a:hover::after { width: 100%; }
+nav.scrolled .nav-links a { color: var(--muted); }
+.nav-links a:hover { color: var(--sky-mid) !important; }
+.nav-cta { padding: 0.65rem 1.4rem !important; font-size: 0.72rem !important; }
+@media(max-width:900px){ .nav-links { display: none; } nav { padding: 1rem 1.5rem; } nav.scrolled { padding: 0.8rem 1.5rem; } }
+/* ── HERO ── */
+.hero {
+min-height: 100vh;
+position: relative;
+display: flex; align-items: flex-end;
+overflow: hidden;
+}
+.hero-bg {
+position: absolute; inset: 0;
+background: url('https://res.cloudinary.com/dvo82wjih/image/upload/v1774381087/469753521_539920815616238_1149663467442559102_n.jpg_gfwrgx.jpg') center/cover no-repeat;
+transform: scale(1.08);
+animation: zoomOut 18s ease-out forwards;
+}
+.hero-bg::after {
+content: '';
+position: absolute; inset: 0;
+background: linear-gradient(
+to top,
+rgba(13,31,45,0.9) 0%,
+rgba(13,31,45,0.4) 50%,
+rgba(13,31,45,0.2) 100%
+);
+}
+@keyframes zoomOut { from{transform:scale(1.08)} to{transform:scale(1)} }
+.hero-content {
+position: relative; z-index: 2;
+padding: 0 3rem 7rem;
+max-width: 820px;
+animation: fadeUp 1.2s cubic-bezier(0.4, 0, 0.2, 1) 0.3s both;
+}
+@keyframes fadeUp { from{opacity:0;transform:translateY(40px)} to{opacity:1;transform:translateY(0)} }
+.hero-label { color: var(--sky); margin-bottom: 1.2rem; animation: fadeUp 1s ease 0.1s both; }
+.hero h1 { color: var(--white); margin-bottom: 1.2rem; }
+.hero h1 em { font-style: italic; color: var(--sky); }
+.hero-sub { color: rgba(255,255,255,0.8); font-size: 1.05rem; max-width: 480px; margin-bottom: 2.5rem; animation: fadeUp 1s ease 0.2s both; }
+.hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; animation: fadeUp 1s ease 0.3s both; }
+.hero-rating {
+position: absolute; bottom: 6rem; right: 3rem; z-index: 2;
+background: rgba(255,255,255,0.15);
+backdrop-filter: blur(20px);
+border: 1px solid rgba(255,255,255,0.25);
+border-radius: 6px;
+padding: 1.2rem 1.6rem;
+text-align: center;
+animation: fadeUp 1s ease 0.5s both, float 3s ease-in-out infinite;
+}
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+.hero-rating .score {
+font-family: 'Cormorant', serif;
+font-size: 3rem; font-weight: 300; color: var(--white); line-height: 1;
+}
+.hero-rating .stars { color: var(--sky); font-size: 0.9rem; margin: 0.3rem 0; letter-spacing: 0.15em; }
+.hero-rating .count { font-size: 0.68rem; color: rgba(255,255,255,0.7); letter-spacing: 0.12em; text-transform: uppercase; }
+@media(max-width:600px){ .hero-content{padding:0 1.5rem 10rem} .hero-rating{display:none} h1{font-size:clamp(2.2rem,10vw,4rem)} }
+/* ── SECTION WRAPPER ── */
+section { padding: 6rem 3rem; }
+@media(max-width:768px){ section { padding: 4rem 1.5rem; } }
+@media(max-width:480px){ section { padding: 3rem 1rem; } }
+.container { max-width: 1180px; margin: 0 auto; }
+.container-sm { max-width: 780px; margin: 0 auto; }
+.sec-header { margin-bottom: 3.5rem; }
+.sec-header .label { margin-bottom: 0.8rem; }
+.sec-header h2 { margin-bottom: 0.8rem; color: var(--ink); }
+.sec-header p { max-width: 500px; }
+.sec-header.center { text-align: center; }
+.sec-header.center p { margin: 0.8rem auto 0; }
+@media(max-width:600px){ .sec-header { margin-bottom: 2.5rem; } }
+/* ── WHY ── */
+.why { background: var(--sky-pale); }
+.why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); gap: 1.5px; background: var(--rule); border: 1px solid var(--rule); }
+.why-card {
+background: var(--white);
+padding: 2.5rem 1.8rem;
+text-align: center;
+transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.why-card:hover { background: var(--sky-pale); transform: translateY(-6px); }
+.why-icon {
+width: 52px; height: 52px;
+border: 1.5px solid var(--sky-mid);
+border-radius: 50%;
+display: flex; align-items: center; justify-content: center;
+margin: 0 auto 1.3rem;
+color: var(--sky-deep);
+transition: all 0.4s ease;
+}
+.why-card:hover .why-icon { background: var(--sky-pale); transform: rotate(15deg) scale(1.1); }
+.why-icon svg { width: 22px; height: 22px; stroke: currentColor; fill: none; stroke-width: 1.5; }
+.why-card h3 { font-size: 1.25rem; color: var(--ink); margin-bottom: 0.5rem; }
+.why-card p { font-size: 0.85rem; }
+@media(max-width:600px){ .why-card{padding:2rem 1.2rem} }
+/* ── SPECIALTIES ── */
+.specialties { background: var(--white); }
+.spec-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.5rem; }
+@media(max-width:900px){ .spec-grid{ grid-template-columns: 1fr 1fr; } }
+@media(max-width:580px){ .spec-grid{ grid-template-columns: 1fr; } }
+.spec-card { position: relative; overflow: hidden; border-radius: 4px; transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+.spec-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-lg); }
+.spec-card-img { aspect-ratio: 3/4; overflow: hidden; }
+.spec-card-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1); }
+.spec-card:hover .spec-card-img img { transform: scale(1.1); }
+.spec-card-body { padding: 1.5rem 0 0; }
+.spec-tag {
+display: inline-block;
+font-size: 0.6rem; letter-spacing: 0.2em; text-transform: uppercase;
+background: var(--sky-pale); color: var(--sky-deep);
+border: 1px solid var(--sky-mid);
+padding: 0.25rem 0.8rem; border-radius: 2px;
+margin-bottom: 0.6rem; font-weight: 500;
+}
+.spec-card h3 { color: var(--ink); margin-bottom: 0.4rem; font-size: 1.5rem; }
+.spec-card p { font-size: 0.82rem; color: var(--muted); }
+.spec-price { font-family: 'Cormorant', serif; font-size: 1.4rem; font-style: italic; color: var(--sky-deep); margin-top: 0.6rem; }
+/* ── MENU ── */
+.menu-sec { background: var(--off-white); }
+.menu-tabs { display: flex; gap: 0; flex-wrap: wrap; border-bottom: 1px solid var(--rule); margin-bottom: 3rem; }
+.menu-tab {
+background: none; border: none; cursor: pointer;
+font-family: 'Outfit', sans-serif; font-size: 0.72rem; font-weight: 400;
+letter-spacing: 0.18em; text-transform: uppercase;
+padding: 1rem 1.6rem;
+color: var(--muted);
+border-bottom: 2px solid transparent;
+margin-bottom: -1px;
+transition: all 0.3s ease;
+position: relative;
+}
+.menu-tab::after {
+content: '';
+position: absolute;
+bottom: 0; left: 50%;
+width: 0; height: 2px;
+background: var(--sky-deep);
+transition: all 0.3s ease;
+transform: translateX(-50%);
+}
+.menu-tab:hover { color: var(--sky-deep); }
+.menu-tab.active { color: var(--sky-deep); }
+.menu-tab.active::after { width: 100%; }
+.menu-panel { display: none; }
+.menu-panel.active { display: block; animation: fadeIn 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+@keyframes fadeIn { from{opacity:0;transform:translateY(12px)} to{opacity:1;transform:translateY(0)} }
+.menu-subsection { margin-bottom: 2.5rem; }
+.menu-sub-label {
+font-size: 0.62rem; letter-spacing: 0.25em; text-transform: uppercase;
+color: var(--sky-deep); font-weight: 500;
+padding-bottom: 0.7rem;
+border-bottom: 1px solid var(--rule);
+margin-bottom: 0.5rem;
+}
+.menu-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0; }
+@media(max-width:680px){ .menu-grid { grid-template-columns: 1fr; } }
+.menu-item {
+display: flex; justify-content: space-between; align-items: flex-start;
+gap: 1.2rem; padding: 1.1rem 1.2rem;
+border-bottom: 1px solid var(--rule);
+transition: all 0.25s ease;
+}
+.menu-item:hover { background: var(--sky-pale); padding-left: 1.5rem; }
+.menu-item-info h4 { font-family: 'Cormorant', serif; font-size: 1.1rem; font-weight: 400; color: var(--ink); margin-bottom: 0.15rem; }
+.menu-item-info p { font-size: 0.75rem; color: var(--muted); line-height: 1.5; }
+.menu-price { font-family: 'Cormorant', serif; font-size: 1.1rem; font-style: italic; color: var(--sky-deep); white-space: nowrap; flex-shrink: 0; }
+@media(max-width:600px){ .menu-tabs{justify-content:flex-start;overflow-x:auto;-webkit-overflow-scrolling:touch} .menu-tab{padding:0.8rem 1.2rem;font-size:0.68rem} }
+/* ── HOY ── */
+.hoy {
+background: var(--sky-dark);
+position: relative; overflow: hidden;
+}
+.hoy::before {
+content: '';
+position: absolute; inset: 0;
+background: url('https://res.cloudinary.com/dvo82wjih/image/upload/v1774379769/AF1QipPPhgxnxygi4JLfIDw8VaRsanyGGv_b7FkStLmO_s680-w680-h510-rw_jdmpbx.webp') center/cover;
+opacity: 0.12;
+animation: slowPan 30s ease-in-out infinite;
+}
+@keyframes slowPan { 0%, 100% { transform: scale(1) translateX(0); } 50% { transform: scale(1.05) translateX(-10px); } }
+.hoy-inner { position: relative; z-index: 2; }
+.hoy-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+@media(max-width:768px){ .hoy-grid { grid-template-columns: 1fr; gap: 2.5rem; } }
+.hoy .label { color: var(--sky); }
+.hoy h2 { color: var(--white); margin-top: 0.5rem; }
+.hoy p { color: rgba(255,255,255,0.75); margin-top: 1rem; }
+.hoy-cards { display: flex; flex-direction: column; gap: 1rem; }
+.hoy-card {
+background: rgba(255,255,255,0.1);
+backdrop-filter: blur(16px);
+border: 1px solid rgba(255,255,255,0.2);
+border-radius: 4px;
+padding: 1.6rem;
+transition: all 0.4s ease;
+}
+.hoy-card:hover { background: rgba(255,255,255,0.15); transform: translateX(8px); }
+.hoy-badge {
+font-size: 0.6rem; letter-spacing: 0.22em; text-transform: uppercase;
+color: var(--sky);
+background: rgba(168,212,238,0.15);
+border: 1px solid rgba(168,212,238,0.35);
+display: inline-block; padding: 0.25rem 0.85rem; border-radius: 2px;
+margin-bottom: 0.7rem; font-weight: 500;
+}
+.hoy-dish { font-family: 'Cormorant', serif; font-size: 1.6rem; color: var(--white); margin-bottom: 0.3rem; }
+.hoy-desc { font-size: 0.82rem; color: rgba(255,255,255,0.7); margin-bottom: 0.8rem; }
+.hoy-price { font-family: 'Cormorant', serif; font-size: 1.8rem; font-style: italic; color: var(--sky); }
+/* ── EXPERIENCE ── */
+.experience { background: var(--white); }
+.exp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: center; }
+@media(max-width:860px){ .exp-grid { grid-template-columns: 1fr; gap: 3rem; } }
+.exp-imgs { position: relative; }
+.exp-img-main { width: 100%; aspect-ratio: 4/5; object-fit: cover; border-radius: 4px; box-shadow: var(--shadow); }
+.exp-img-float {
+position: absolute; width: 52%; aspect-ratio: 1; object-fit: cover;
+bottom: -3rem; right: -2rem;
+border: 6px solid var(--white); border-radius: 4px;
+box-shadow: var(--shadow-lg);
+transition: all 0.4s ease;
+}
+.exp-img-float:hover { transform: translateY(-8px); box-shadow: var(--shadow-xl); }
+@media(max-width:860px){ .exp-img-float { right: 0; bottom: -2rem; width: 45%; } }
+.exp-text .label { margin-bottom: 0.8rem; }
+.exp-text h2 { margin-bottom: 1.4rem; }
+.exp-text p { margin-bottom: 1rem; }
+.exp-vibes { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.8rem; }
+.vibe {
+padding: 0.4rem 1.1rem;
+border: 1px solid var(--sky-mid);
+color: var(--sky-dark);
+font-size: 0.72rem; letter-spacing: 0.1em;
+border-radius: 50px; background: var(--sky-pale);
+transition: all 0.3s ease;
+}
+.vibe:hover { background: var(--sky-deep); color: var(--white); border-color: var(--sky-deep); transform: translateY(-2px); }
+/* ── GALLERY ── */
+.gallery { background: var(--sky-pale); padding: 5rem 0; }
+.gallery .sec-header { padding: 0 3rem; }
+@media(max-width:600px){ .gallery .sec-header { padding: 0 1.5rem; } }
+.gallery-grid {
+display: grid;
+grid-template-columns: repeat(4,1fr);
+grid-auto-rows: 260px;
+gap: 4px;
+margin-top: 2.5rem;
+}
+@media(max-width:900px){ .gallery-grid { grid-template-columns: repeat(2,1fr); grid-auto-rows: 220px; } }
+@media(max-width:480px){ .gallery-grid { grid-auto-rows: 180px; } }
+.gallery-item { overflow: hidden; cursor: pointer; position: relative; }
+.gallery-item:nth-child(1) { grid-column: 1/3; grid-row: 1/3; }
+.gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s cubic-bezier(0.4, 0, 0.2, 1); }
+.gallery-item:hover img { transform: scale(1.1); }
+.gallery-item::after {
+content: ''; position: absolute; inset: 0;
+background: rgba(47,139,191,0);
+transition: background 0.4s ease;
+}
+.gallery-item:hover::after { background: rgba(47,139,191,0.15); }
+/* ── EVENTS ── */
+.events { background: var(--white); }
+.events-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); gap: 1.5rem; }
+.event-card {
+border: 1px solid var(--rule);
+border-radius: 4px;
+padding: 2.5rem 2rem;
+text-align: center;
+transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+background: var(--white);
+}
+.event-card:hover { border-color: var(--sky-mid); background: var(--sky-pale); transform: translateY(-8px); box-shadow: var(--shadow-lg); }
+.event-icon-wrap {
+width: 56px; height: 56px;
+border: 1.5px solid var(--sky-mid);
+border-radius: 50%;
+display: flex; align-items: center; justify-content: center;
+margin: 0 auto 1.3rem;
+color: var(--sky-deep);
+transition: all 0.4s ease;
+}
+.event-card:hover .event-icon-wrap { background: var(--sky-pale); transform: rotate(10deg) scale(1.1); }
+.event-icon-wrap svg { width: 24px; height: 24px; stroke: currentColor; fill: none; stroke-width: 1.5; }
+.event-card h3 { color: var(--ink); margin-bottom: 0.7rem; font-size: 1.45rem; }
+.event-card p { font-size: 0.85rem; margin-bottom: 1.5rem; }
+/* ── REVIEWS CAROUSEL ── */
+.reviews { 
+background: var(--sky-pale); 
+overflow: hidden;
+padding: 6rem 0;
+}
+.reviews-header {
+padding: 0 3rem 3rem;
+display: flex;
+justify-content: space-between;
+align-items: flex-start;
+gap: 2rem;
+flex-wrap: wrap;
+}
+@media(max-width:600px){ .reviews-header { padding: 0 1.5rem 3rem; } }
+.rating-block .score { font-family: 'Cormorant', serif; font-size: 5rem; line-height: 1; color: var(--sky-deep); font-weight: 300; }
+.rating-block .stars { color: var(--sky-deep); font-size: 1.1rem; letter-spacing: 0.08em; margin: 0.2rem 0; }
+.rating-block .count { font-size: 0.75rem; color: var(--muted); letter-spacing: 0.1em; }
+.reviews-carousel-wrapper {
+position: relative;
+width: 100vw;
+margin-left: calc(-50vw + 50%);
+overflow: hidden;
+}
+.reviews-carousel {
+display: flex;
+gap: 1.5rem;
+animation: scrollReviews 60s linear infinite;
+width: max-content;
+padding: 0 3rem;
+}
+@media(max-width:600px){ .reviews-carousel { padding: 0 1.5rem; gap: 1rem; animation-duration: 45s; } }
+.reviews-carousel:hover { animation-play-state: paused; }
+@keyframes scrollReviews {
+0% { transform: translateX(0); }
+100% { transform: translateX(-50%); }
+}
+.review-card {
+background: var(--white);
+border-radius: 4px;
+padding: 1.8rem;
+box-shadow: var(--shadow);
+transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+min-width: 320px;
+max-width: 320px;
+flex-shrink: 0;
+}
+@media(max-width:480px){ .review-card { min-width: 280px; max-width: 280px; padding: 1.4rem; } }
+.review-card:hover { 
+box-shadow: var(--shadow-lg);
+transform: translateY(-8px) scale(1.02);
+}
+.review-stars { color: var(--sky-deep); font-size: 0.85rem; letter-spacing: 0.1em; margin-bottom: 0.9rem; }
+.review-text { font-size: 0.88rem; font-style: italic; color: var(--ink-soft); line-height: 1.75; margin-bottom: 1.2rem; }
+.review-author { display: flex; align-items: center; gap: 0.8rem; }
+.review-av {
+width: 36px; height: 36px; border-radius: 50%;
+background: linear-gradient(135deg, var(--sky-pale), var(--sky-mid));
+border: 2px solid var(--white);
+display: flex; align-items: center; justify-content: center;
+font-family: 'Cormorant', serif; font-size: 0.95rem; color: var(--sky-deep);
+box-shadow: 0 2px 8px rgba(47,139,191,0.2);
+}
+.review-name { font-size: 0.85rem; font-weight: 500; color: var(--ink); }
+.review-date { font-size: 0.7rem; color: var(--muted); }
+.carousel-nav {
+display: flex;
+justify-content: center;
+gap: 0.5rem;
+margin-top: 2rem;
+}
+.carousel-dot {
+width: 10px;
+height: 10px;
+border-radius: 50%;
+background: var(--sky-mid);
+border: none;
+cursor: pointer;
+transition: all 0.3s ease;
+}
+.carousel-dot:hover { background: var(--sky-deep); transform: scale(1.2); }
+.carousel-dot.active {
+background: var(--sky-deep);
+transform: scale(1.4);
+box-shadow: 0 0 0 3px rgba(47,139,191,0.2);
+}
+/* ── CTA BLOCK ── */
+.cta-block {
+background: var(--sky-deep);
+text-align: center;
+position: relative; overflow: hidden;
+}
+.cta-block::before {
+content: '';
+position: absolute; top: -50%; left: -20%;
+width: 140%; height: 200%;
+background: radial-gradient(ellipse at 60% 40%, rgba(255,255,255,0.1) 0%, transparent 65%);
+pointer-events: none;
+animation: pulse 4s ease-in-out infinite;
+}
+@keyframes pulse { 0%, 100% { opacity: 0.5; transform: scale(1); } 50% { opacity: 0.8; transform: scale(1.05); } }
+.cta-block .label { color: var(--sky); margin-bottom: 1rem; }
+.cta-block h2 { color: var(--white); margin-bottom: 0.8rem; }
+.cta-block p { color: rgba(255,255,255,0.8); margin-bottom: 2.2rem; }
+.cta-urgency { display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; margin-bottom: 2.5rem; }
+.urg-item { display: flex; align-items: center; gap: 0.5rem; font-size: 0.8rem; color: rgba(255,255,255,0.8); }
+.urg-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--sky); flex-shrink: 0; animation: blink 2s ease-in-out infinite; }
+@keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+.cta-actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+@media(max-width:600px){ .cta-urgency{gap:1rem} .urg-item{font-size:0.75rem} }
+/* ── HORARIO ── */
+.horario { background: var(--white); }
+.horario-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px,1fr)); gap: 1rem; }
+.hora-card {
+border: 1px solid var(--rule); border-radius: 4px;
+padding: 1.4rem 1.2rem;
+display: flex; justify-content: space-between; align-items: center;
+transition: all 0.3s ease;
+}
+.hora-card:hover { border-color: var(--sky-mid); transform: translateY(-4px); box-shadow: var(--shadow); }
+.hora-card.today { border-color: var(--sky-deep); background: var(--sky-pale); box-shadow: 0 0 0 2px rgba(47,139,191,0.1); }
+.hora-day { font-size: 0.68rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.2rem; }
+.hora-hours { font-family: 'Cormorant', serif; font-size: 1.1rem; color: var(--ink); }
+.hora-open {
+font-size: 0.62rem; letter-spacing: 0.15em; text-transform: uppercase;
+background: rgba(47,139,191,0.12); color: var(--sky-deep);
+border: 1px solid rgba(47,139,191,0.3);
+padding: 0.25rem 0.7rem; border-radius: 2px;
+font-weight: 500;
+}
+.hora-closed { font-size: 0.72rem; color: var(--muted-lt); }
+@media(max-width:600px){ .hora-card{padding:1.2rem 0.8rem} .hora-hours{font-size:1rem} }
+/* ── LOCATION ── */
+.location { background: var(--sky-pale); }
+.location-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5rem; align-items: start; }
+@media(max-width:800px){ .location-grid { grid-template-columns: 1fr; } }
+.map-frame {
+width: 100%; height: 380px; border-radius: 4px;
+border: 1px solid var(--rule); overflow: hidden;
+box-shadow: var(--shadow);
+transition: box-shadow 0.4s ease;
+}
+.map-frame:hover { box-shadow: var(--shadow-lg); }
+.map-frame iframe { width: 100%; height: 100%; border: none; }
+.contact-list { display: flex; flex-direction: column; gap: 1.6rem; }
+.c-item { display: flex; gap: 1.2rem; align-items: flex-start; }
+.c-icon { width: 40px; height: 40px; border: 1.5px solid var(--sky-mid); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 0.1rem; transition: all 0.3s ease; }
+.c-item:hover .c-icon { background: var(--sky-pale); transform: rotate(10deg); }
+.c-icon svg { width: 18px; height: 18px; stroke: var(--sky-deep); fill: none; stroke-width: 1.5; }
+.c-label { font-size: 0.62rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--sky-deep); font-weight: 500; margin-bottom: 0.2rem; }
+.c-val { font-size: 0.92rem; color: var(--ink); }
+.c-val a { color: var(--sky-dark); transition: color 0.2s; }
+.c-val a:hover { color: var(--sky-deep); }
+.contact-actions { display: flex; gap: 0.75rem; margin-top: 2rem; flex-wrap: wrap; }
+@media(max-width:600px){ .map-frame{height:300px} .contact-list{gap:1.2rem} }
+/* ── SOCIAL ── */
+.social { background: var(--white); }
+.social-feed { display: grid; grid-template-columns: repeat(4,1fr); gap: 4px; margin-bottom: 2.5rem; }
+@media(max-width:600px){ .social-feed { grid-template-columns: repeat(2,1fr); } }
+.soc-post { position: relative; aspect-ratio: 1; overflow: hidden; cursor: pointer; border-radius: 2px; }
+.soc-post img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1); }
+.soc-post:hover img { transform: scale(1.1); }
+.soc-overlay {
+position: absolute; inset: 0;
+background: rgba(47,139,191,0);
+display: flex; align-items: center; justify-content: center;
+transition: background 0.4s ease;
+}
+.soc-post:hover .soc-overlay { background: rgba(47,139,191,0.4); }
+.soc-overlay svg { width: 30px; height: 30px; stroke: #fff; fill: none; stroke-width: 1.5; opacity: 0; transition: all 0.4s ease; transform: scale(0.8); }
+.soc-post:hover .soc-overlay svg { opacity: 1; transform: scale(1); }
+/* ── FAQ ── */
+.faq { background: var(--sky-pale); }
+.faq-wrap { max-width: 700px; margin: 0 auto; }
+.faq-item { border-bottom: 1px solid var(--rule); }
+.faq-q {
+width: 100%; background: none; border: none; cursor: pointer; text-align: left;
+padding: 1.4rem 0;
+display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+font-family: 'Cormorant', serif; font-size: 1.15rem; color: var(--ink);
+transition: all 0.3s ease;
+}
+.faq-q:hover { color: var(--sky-deep); }
+.faq-ico { width: 26px; height: 26px; border: 1.5px solid var(--sky-mid); border-radius: 50%; flex-shrink: 0; display: flex; align-items: center; justify-content: center; color: var(--sky-deep); font-size: 1.1rem; transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+.faq-item.open .faq-ico { transform: rotate(135deg); background: var(--sky-pale); border-color: var(--sky-deep); }
+.faq-a { max-height: 0; overflow: hidden; transition: max-height 0.5s cubic-bezier(0.4, 0, 0.2, 1); }
+.faq-item.open .faq-a { max-height: 250px; padding-bottom: 1.2rem; }
+.faq-a p { font-size: 0.88rem; color: var(--ink-soft); }
+/* ── SEO ── */
+.seo { background: var(--white); padding: 4rem 3rem; }
+.seo-inner { max-width: 860px; margin: 0 auto; text-align: center; }
+.seo-inner h2 { font-size: 1.8rem; margin-bottom: 1.2rem; }
+.seo-inner p { margin-bottom: 0.9rem; font-size: 0.88rem; }
+.seo-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; margin-top: 1.5rem; }
+.seo-tag { padding: 0.35rem 0.9rem; background: var(--sky-pale); border: 1px solid var(--sky-mid); border-radius: 2px; font-size: 0.7rem; color: var(--sky-dark); letter-spacing: 0.06em; transition: all 0.3s ease; }
+.seo-tag:hover { background: var(--sky-deep); color: var(--white); border-color: var(--sky-deep); transform: translateY(-2px); }
+@media(max-width:600px){ .seo{padding:3rem 1.5rem} }
+/* ── FOOTER ── */
+footer { background: var(--ink); padding: 5rem 3rem 2.5rem; }
+@media(max-width:600px){ footer { padding: 4rem 1.5rem 2rem; } }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 3rem; margin-bottom: 3rem; }
+@media(max-width:900px){ .footer-grid { grid-template-columns: 1fr 1fr; } }
+@media(max-width:500px){ .footer-grid { grid-template-columns: 1fr; gap: 2rem; } }
+.footer-logo { font-family: 'Cormorant', serif; font-size: 1.5rem; color: var(--white); margin-bottom: 0.8rem; display: block; transition: all 0.3s ease; }
+.footer-logo:hover { color: var(--sky); }
+.footer-logo span { color: var(--sky-mid); font-style: italic; }
+.footer-brand p { font-size: 0.82rem; color: rgba(255,255,255,0.5); max-width: 260px; }
+.footer-col h4 { font-size: 0.62rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--sky-mid); margin-bottom: 1.2rem; font-family: 'Outfit', sans-serif; font-weight: 500; }
+.footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 0.7rem; }
+.footer-col li, .footer-col a { font-size: 0.83rem; color: rgba(255,255,255,0.55); transition: all 0.25s ease; position: relative; }
+.footer-col a::before {
+content: '';
+position: absolute;
+left: -10px; top: 50%;
+width: 0; height: 1px;
+background: var(--sky);
+transition: width 0.3s ease;
+transform: translateY(-50%);
+}
+.footer-col a:hover::before { width: 6px; }
+.footer-col a:hover { color: var(--sky); padding-left: 4px; }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1.5rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
+.footer-bottom p { font-size: 0.72rem; color: rgba(255,255,255,0.35); }
+/* ── FLOAT ── */
+.float-bar { position: fixed; bottom: 1.5rem; right: 1.5rem; z-index: 300; display: flex; flex-direction: column; gap: 0.6rem; align-items: flex-end; }
+.fb { display: flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.4rem; border-radius: 3px; font-family: 'Outfit', sans-serif; font-size: 0.72rem; font-weight: 400; letter-spacing: 0.14em; text-transform: uppercase; border: none; cursor: pointer; box-shadow: 0 4px 20px rgba(13,31,45,0.2); transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1); text-decoration: none; white-space: nowrap; }
+.fb-r { background: var(--sky-deep); color: var(--white); }
+.fb-r:hover { background: var(--sky-dark); transform: translateY(-4px); box-shadow: 0 8px 30px rgba(47,139,191,0.4); }
+.fb-w { background: #25D366; color: #fff; }
+.fb-w:hover { background: #1cb857; transform: translateY(-4px); box-shadow: 0 8px 30px rgba(37,211,102,0.4); }
+.mobile-bar { display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 300; background: var(--white); border-top: 1px solid var(--rule); padding: 0.7rem 1rem; gap: 0.7rem; box-shadow: 0 -4px 20px rgba(0,0,0,0.1); }
+@media(max-width:700px){ .mobile-bar{display:flex} .float-bar{display:none} body{padding-bottom:0} section:last-of-type{padding-bottom:8rem} }
+.mobile-bar a { flex: 1; display: flex; align-items: center; justify-content: center; gap: 0.4rem; padding: 0.9rem; font-family: 'Outfit', sans-serif; font-size: 0.72rem; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; border-radius: 3px; text-decoration: none; transition: all 0.3s ease; }
+.mobile-bar a:active { transform: scale(0.98); }
+.mb-c { background: var(--sky-deep); color: #fff; }
+.mb-c:hover { background: var(--sky-dark); }
+.mb-w { background: #25D366; color: #fff; }
+.mb-w:hover { background: #1cb857; }
+/* ── FADE IN ── */
+.fi { opacity: 0; transform: translateY(30px); transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1), transform 0.8s cubic-bezier(0.4, 0, 0.2, 1); }
+.fi.vis { opacity: 1; transform: none; }
+.fi-d1 { transition-delay: 0.1s; }
+.fi-d2 { transition-delay: 0.2s; }
+.fi-d3 { transition-delay: 0.3s; }
+/* ── MOBILE OPTIMIZATIONS ── */
+@media(max-width:480px) {
+h1 { font-size: 2.2rem; line-height: 1.1; }
+h2 { font-size: 1.6rem; }
+.btn { padding: 0.8rem 1.4rem; font-size: 0.7rem; }
+.hero-content { padding: 0 1.2rem 10rem; }
+.hero-sub { font-size: 0.95rem; }
+.hero-actions { flex-direction: column; width: 100%; }
+.hero-actions .btn { width: 100%; }
+.why-grid { grid-template-columns: 1fr 1fr; }
+.spec-grid { grid-template-columns: 1fr; }
+.exp-grid { gap: 2rem; }
+.exp-img-float { width: 40%; right: 0; }
+.hoy-grid { gap: 2rem; }
+.location-grid { gap: 2rem; }
+.footer-grid { gap: 2rem; }
+}
+</style>
+</head>
+<body>
+<!-- NAV -->
+<nav id="nav">
+<a href="#inicio" class="nav-logo">Gastrobar La <span>Roca</span></a>
+<ul class="nav-links">
+<li><a href="#carta">Carta</a></li>
+<li><a href="#galeria">Galeria</a></li>
+<li><a href="#eventos">Eventos</a></li>
+<li><a href="#horario">Horario</a></li>
+<li><a href="#contacto">Contacto</a></li>
+<li><a href="tel:646222977" class="btn btn-primary nav-cta">Reservar</a></li>
+</ul>
+</nav>
+<!-- HERO -->
+<section class="hero" id="inicio">
+<div class="hero-bg"></div>
+<div class="hero-content">
+<span class="label hero-label">Gastrobar · El Ejido · Almeria</span>
+<h1>Sabor que<br>se <em>queda</em></h1>
+<p class="hero-sub">Brasa, producto fresco y terraza al sol. El gastrobar de referencia en El Ejido con mas de 400 opiniones de cinco estrellas.</p>
+<div class="hero-actions">
+<a href="tel:646222977" class="btn btn-primary">Reservar mesa ahora</a>
+<a href="#galeria" class="btn btn-white">Ver el local</a>
+</div>
+</div>
+<div class="hero-rating">
+<div class="score">4.7</div>
+<div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+<div class="count">+400 resenas Google</div>
+</div>
+</section>
+<!-- POR QUE VENIR -->
+<section class="why fi" id="porque">
+<div class="container">
+<div class="sec-header center">
+<span class="label">Por que venir</span>
+<h2>Cuatro razones</h2>
+</div>
+<div class="why-grid">
+<div class="why-card fi fi-d1">
+<div class="why-icon">
+<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 2v2M12 20v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M2 12h2M20 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+</div>
+<h3>Terraza al sol</h3>
+<p>El mejor sitio de El Ejido para comer al aire libre. Climatizada en invierno, refrescada en verano.</p>
+</div>
+<div class="why-card fi fi-d2">
+<div class="why-icon">
+<svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M8 12h8M12 8v8"/></svg>
+</div>
+<h3>Producto de mercado</h3>
+<p>Compramos cada manana. Sin congelados, sin atajos. El sabor del producto fresco lo nota cualquiera.</p>
+</div>
+<div class="why-card fi fi-d3">
+<div class="why-icon">
+<svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+</div>
+<h3>Buen ambiente</h3>
+<p>Un espacio donde la gente repite. Ni demasiado formal ni demasiado ruidoso. Como tiene que ser.</p>
+</div>
+<div class="why-card fi">
+<div class="why-icon">
+<svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+</div>
+<h3>Centro de El Ejido</h3>
+<p>En C. Madrid 5, a dos pasos de todo. Facil de encontrar, imposible de olvidar.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- ESPECIALIDADES -->
+<section class="specialties fi" id="especialidades">
+<div class="container">
+<div class="sec-header">
+<span class="label">Lo que nos define</span>
+<h2>Especialidades</h2>
+<p>Los platos que se piden solos y se comparten en redes. Las estrellas de la casa.</p>
+</div>
+<div class="spec-grid">
+<div class="spec-card fi fi-d1">
+<div class="spec-card-img">
+<img src="https://res.cloudinary.com/dvo82wjih/image/upload/v1774380703/entrecot-de-angus-jugoso_oapr4w.jpg" alt="Brasa La Roca">
+</div>
+<div class="spec-card-body">
+<span class="spec-tag">A la Brasa</span>
+<h3>Entrecot de Angus</h3>
+<p>Madurado y cocinado a la brasa. Un corte que habla por si solo con sal Maldon.</p>
+<div class="spec-price">32 €</div>
+</div>
+</div>
+<div class="spec-card fi fi-d2">
+<div class="spec-card-img">
+<img src="https://res.cloudinary.com/dvo82wjih/image/upload/v1774380805/mesa-habla-gamba-roja-garrucha-almeria-3_sy6k9q.jpg" alt="Mariscos La Roca">
+</div>
+<div class="spec-card-body">
+<span class="spec-tag">De la Mar</span>
+<h3>Gamba Roja de Almeria</h3>
+<p>Al pilpil o a la sal. Producto mediterraneo en estado puro, sin disfraces.</p>
+<div class="spec-price">20 €</div>
+</div>
+</div>
+<div class="spec-card fi fi-d3">
+<div class="spec-card-img">
+<img src="https://res.cloudinary.com/dvo82wjih/image/upload/v1774380878/Arroz_20con_20bogavante_woltup.jpg" alt="Arroz La Roca">
+</div>
+<div class="spec-card-body">
+<span class="spec-tag">Arroces</span>
+<h3>Arroz con Bogavante</h3>
+<p>Elaborado al momento. Sabor intenso, caldo de carcasas y bogavante de temporada.</p>
+<div class="spec-price">Consultar</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CARTA -->
+<section class="menu-sec fi" id="carta">
+<div class="container">
+<div class="sec-header">
+<span class="label">Nuestra carta</span>
+<h2>Para cada momento</h2>
+</div>
+<div class="menu-tabs">
+<button class="menu-tab active" onclick="tab('huerta',this)">De la Huerta</button>
+<button class="menu-tab" onclick="tab('picar',this)">Para Picar</button>
+<button class="menu-tab" onclick="tab('brasa',this)">A la Brasa</button>
+<button class="menu-tab" onclick="tab('mar',this)">De la Mar</button>
+<button class="menu-tab" onclick="tab('arroces',this)">Arroces</button>
+</div>
+<!-- HUERTA -->
+<div id="p-huerta" class="menu-panel active">
+<div class="menu-grid">
+<div class="menu-item"><div class="menu-item-info"><h4>Ensalada Mixta</h4></div><span class="menu-price">12 €</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Ensalada de la Casa</h4><p>Meclum, pina, aguacate, langostinos, zanahoria, cherry, surimi y salsa rosa.</p></div><span class="menu-price">14 €</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Tomate de Temporada</h4><p>Opcional: melva, anchoas o aguacate.</p></div><span class="menu-price">16 €</span></div>
+</div>
+</div>
+<!-- PICAR -->
+<div id="p-picar" class="menu-panel">
+<div class="menu-grid">
+<div class="menu-item"><div class="menu-item-info"><h4>Ensalada de la Casa</h4><p>Lechuga, cherry, picatostes, pollo, queso curado y salsa cesar.</p></div><span class="menu-price">14 €</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Queso Curado</h4><p>Acompanado de almendras y mermelada de fresa.</p></div><span class="menu-price">12 €</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Jamon Iberico de Cebo</h4><p>Con rebanadas de pan tostado y salmorejo.</p></div><span class="menu-price">18 €</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Patatas Bravas</h4><p>Dados de patatas con nuestra salsa brava y polvo japones itotoragats.</p></div><span class="menu-price">12 €</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Patatas Cheddar y Beicon</h4><p>Patatas fritas, salsa de queso cheddar y beicon crujiente.</p></div><span class="menu-price">14 €</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Croquetas Caseras (10 uds.)</h4><p>Variado de croquetas caseras sobre base de mermelada.</p></div><span class="menu-price">16 €</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Mix de Fingers</h4><p>Crujiente de pollo, gamba gabardina, bolitas de gouda, nuggets, patatas fritas y salsas.</p></div><span class="menu-price">15 €</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Revuelto de Gulas y Gambas</h4></div><span class="menu-price">12 €</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Huevos Rotos de Corral</h4><p>A elegir: jamon iberico · Gulas y gambas · Foie y px · Secreto iberico a la brasa.</p></div><span class="menu-price">16 €</span></div>
+</div>
+</div>
+<!-- BRASA -->
+<div id="p-brasa" class="menu-panel">
+<div class="menu-subsection">
+<div class="menu-sub-label">Especial</div>
+<div class="menu-grid">
+<div class="menu-item"><div class="menu-item-info"><h4>Parrillada de Carne</h4><p>Para 2 personas.</p></div><span class="menu-price">40 €</span></div>
+</div>
+</div>
+<div class="menu-subsection">
+<div class="menu-sub-label">Cerdo Iberico</div>
+<div class="menu-grid">
+<div class="menu-item"><div class="menu-item-info"><h4>Costilla Iberica</h4></div><span class="menu-price">20 €</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Pluma Iberica</h4></div><span class="menu-price">22 €</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Secreto Iberico</h4></div><span class="menu-price">18 €</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Lagarto Iberico</h4></div><span class="menu-price">20 €</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Solomillo Duroc</h4></div><span class="menu-price">18 €</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Carrillada Iberica</h4></div><span class="menu-price">18 €</span></div>
+</div>
+</div>
+<div class="menu-subsection">
+<div class="menu-sub-label">Ternera</div>
+<div class="menu-grid">
+<div class="menu-item"><div class="menu-item-info"><h4>Churrasco</h4></div><span class="menu-price">19 €</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Entrana</h4></div><span class="menu-price">20 €</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Solomillo</h4></div><span class="menu-price">26 €</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Entrecot de Angus</h4></div><span class="menu-price">32 €</span></div>
+</div>
+</div>
+</div>
+<!-- MAR -->
+<div id="p-mar" class="menu-panel">
+<div class="menu-grid">
+<div class="menu-item"><div class="menu-item-info"><h4>Gamba Roja al Pilpil</h4></div><span class="menu-price">20 €</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Gamba Roja a la Sal</h4></div><span class="menu-price">20 €</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Bogavante a la Brasa</h4></div><span class="menu-price">30 €</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Tartar de Atun Rojo</h4></div><span class="menu-price">20 €</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Atun Rojo a la Plancha</h4></div><span class="menu-price">18 €</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Aguja a la Plancha</h4></div><span class="menu-price">18 €</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Dorada a la Espalda</h4></div><span class="menu-price">18 €</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Lubina a la Espalda</h4></div><span class="menu-price">18 €</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Pulpo a la Brasa</h4><p>Con aceite de pimenton de la vera y parmentier de patata.</p></div><span class="menu-price">22 €</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Pulpo a la Gallega</h4><p>Sobre patata al vapor.</p></div><span class="menu-price">22 €</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Calamar Nacional (800 grs.)</h4><p>A elegir: frito, a la brasa, en aove o encebollado.</p></div><span class="menu-price">—</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Gallopedro Frito</h4><p>Filete gratinado con ajoblanco y mermelada de pimientos.</p></div><span class="menu-price">22 €</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Bacalao Frito</h4><p>Con alioli de lima y mermelada de tomate.</p></div><span class="menu-price">16 €</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Bocaditos de Bacalado Fritos</h4><p>Con salsa chili.</p></div><span class="menu-price">16 €</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Salmon en Salsa de Citricos</h4></div><span class="menu-price">18 €</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Fritura de Pescado</h4><p>Para 2 personas.</p></div><span class="menu-price">25 €</span></div>
+</div>
+</div>
+<!-- ARROCES -->
+<div id="p-arroces" class="menu-panel">
+<div class="menu-grid">
+<div class="menu-item"><div class="menu-item-info"><h4>Paella Mixta</h4><p>Minimo 2 personas.</p></div><span class="menu-price">Consultar</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Arroz de Marisco</h4><p>Minimo 2 personas.</p></div><span class="menu-price">Consultar</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Arroz Negro</h4><p>Minimo 2 personas.</p></div><span class="menu-price">Consultar</span></div>
+<div class="menu-item"><div class="menu-item-info"><h4>Arroz con Bogavante</h4><p>Minimo 2 personas. Elaborado al momento (25-30 min).</p></div><span class="menu-price">Consultar</span></div>
+</div>
+</div>
+</div>
+</section>
+<!-- HOY RECOMENDAMOS -->
+<section class="hoy fi" id="hoy">
+<div class="container hoy-inner">
+<div class="hoy-grid">
+<div>
+<span class="label">Siempre fresco</span>
+<h2>Hoy recomendamos</h2>
+<p>Cada dia seleccionamos lo mejor del mercado. Producto local, temporada y creatividad. Porque la mejor carta es la que cambia.</p>
+<p style="margin-top:0.8rem;">Pregunta a nuestros camareros por las sugerencias del dia o llamanos antes de venir.</p>
+<a href="tel:646222977" class="btn btn-white" style="margin-top:2rem;">Llamar para saber el menu</a>
+</div>
+<div class="hoy-cards">
+<div class="hoy-card">
+<div class="hoy-badge">Plato del dia</div>
+<div class="hoy-dish">Bacalao al Pilpil</div>
+<div class="hoy-desc">Bacalao desalado en casa, pilpil gelatinoso con AOVE y guindilla. El plato que pide silencio.</div>
+<div class="hoy-price">14 €</div>
+</div>
+<div class="hoy-card">
+<div class="hoy-badge">Sugerencia del chef</div>
+<div class="hoy-dish">Tataki de Atun Rojo</div>
+<div class="hoy-desc">Atun de almadraba, sesamo tostado, salsa ponzu casera y brotes. Solo mientras haya.</div>
+<div class="hoy-price">16 €</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- EXPERIENCIA -->
+<section class="experience fi" id="experiencia">
+<div class="container">
+<div class="exp-grid">
+<div class="exp-imgs">
+<img class="exp-img-main" src="https://res.cloudinary.com/dvo82wjih/image/upload/v1774379726/AF1QipO5DdIqMNAlel6-8mLjvx7K5pa7c9UWJUChD5TU_s680-w680-h510-rw_r8twsq.webp" alt="Interior Gastrobar La Roca">
+<img class="exp-img-float" src="https://res.cloudinary.com/dvo82wjih/image/upload/v1774379859/AF1QipMx1otLY30aAuEDalKu4FcolnBVQ2XwDAENzHYV_s680-w680-h510-rw_vumfwl.webp" alt="Terraza La Roca">
+</div>
+<div class="exp-text">
+<span class="label">La experiencia</span>
+<h2>Un lugar que se siente <em>diferente</em></h2>
+<p>Entras y el olor ya te lo dice todo: hay algo rico haciendose. Las mesas estan bien puestas sin excesos. La luz es buena. La musica acompana sin molestar.</p>
+<p>Aqui no hay prisa. Los platos llegan cuando tienen que llegar. Y cuando vienen, merecen la pena de verdad. Eso es lo que nos cuenta la gente que repite, semana tras semana.</p>
+<p>Si la terraza esta abierta, ya lo sabes: pide mesa fuera. Con el sol de Almeria de fondo, cualquier comida se vuelve especial.</p>
+<div class="exp-vibes">
+<span class="vibe">Terraza soleada</span>
+<span class="vibe">Ambiente intimo</span>
+<span class="vibe">Musica curada</span>
+<span class="vibe">Buena bodega</span>
+<span class="vibe">Grupos bienvenidos</span>
+<span class="vibe">Producto local</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- GALERIA -->
+<section class="gallery fi" id="galeria">
+<div class="sec-header">
+<span class="label">Galeria</span>
+<h2>Con tus propios ojos</h2>
+<p>Platos, terraza y momentos. Asi se ve La Roca desde dentro.</p>
+</div>
+<div class="gallery-grid">
+<div class="gallery-item">
+<img src="https://res.cloudinary.com/dvo82wjih/image/upload/v1774379581/AHVAweo0kv3DmUz2JT3FGI8Dj2xhTSUi8_K4Zy2x7FmcKuHLiPHhS8kFf-pcvP4l26S3KqQDt7TEJjB_jyMbL1SoiYtiByyuZVLljFnFafN3aJYDeLIreI-LGdJPiA6rMGUcM4AsUYPBlX_Rwvyi_s680-w680-h510-rw_bxa4le.webp" alt="La Roca">
+</div>
+<div class="gallery-item">
+<img src="https://res.cloudinary.com/dvo82wjih/image/upload/v1774379726/AF1QipO5DdIqMNAlel6-8mLjvx7K5pa7c9UWJUChD5TU_s680-w680-h510-rw_r8twsq.webp" alt="La Roca interior">
+</div>
+<div class="gallery-item">
+<img src="https://res.cloudinary.com/dvo82wjih/image/upload/v1774379769/AF1QipPPhgxnxygi4JLfIDw8VaRsanyGGv_b7FkStLmO_s680-w680-h510-rw_jdmpbx.webp" alt="La Roca platos">
+</div>
+<div class="gallery-item">
+<img src="https://res.cloudinary.com/dvo82wjih/image/upload/v1774379799/AHVAwerap2CGVTFqLjbnTCzG4-xedmuxFMVJnvmJKycsdFz53kfo84cvJktnXRPSK1h8LiJUYuJNDO7tGC9qgGE2V9P2JpiJUVjVmAm0sXCo0MQJuis_k-VlMTTwKXVU-6fR1F_h5XJ1eQ_s680-w680-h510-rw_wuscgz.webp" alt="La Roca brasa">
+</div>
+<div class="gallery-item">
+<img src="https://res.cloudinary.com/dvo82wjih/image/upload/v1774379823/AHVAwep3uAqkVh229ZfLYXLTS0oc2w0kp4ULY-iKV0FrsSfWSO1oEoIUScOMQtqvhovqslq3Khk5GGvWTwPZnR0b0STZ0KEDJd02a3z0dudIJLcLd86N-HJinD5ecgRD-w7nzESeNL_q0w_s680-w680-h510-rw_t1j7xd.webp" alt="La Roca mariscos">
+</div>
+<div class="gallery-item">
+<img src="https://res.cloudinary.com/dvo82wjih/image/upload/v1774379849/AF1QipOsEbRqLxnNVvvD-Q5ENqPh33urGODxHmzPFGnG_s680-w680-h510-rw_fpnnqw.webp" alt="La Roca ambiente">
+</div>
+<div class="gallery-item">
+<img src="https://res.cloudinary.com/dvo82wjih/image/upload/v1774379859/AF1QipMx1otLY30aAuEDalKu4FcolnBVQ2XwDAENzHYV_s680-w680-h510-rw_vumfwl.webp" alt="La Roca terraza">
+</div>
+</div>
+</section>
+<!-- EVENTOS -->
+<section class="events fi" id="eventos">
+<div class="container">
+<div class="sec-header center">
+<span class="label">Grupos y eventos</span>
+<h2>Celebra en La Roca</h2>
+<p>Desde 8 personas. Sin estres, con todo organizado. Solo tienes que venir y disfrutar.</p>
+</div>
+<div class="events-grid">
+<div class="event-card fi fi-d1">
+<div class="event-icon-wrap">
+<svg viewBox="0 0 24 24"><path d="M20 7H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+</div>
+<h3>Cumpleanos y celebraciones</h3>
+<p>Menu especial, decoracion, botella de cava y tarta sorpresa. Lo recordareis todos.</p>
+<a href="tel:646222977" class="btn btn-primary">Preguntar disponibilidad</a>
+</div>
+<div class="event-card fi fi-d2">
+<div class="event-icon-wrap">
+<svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+</div>
+<h3>Comidas de empresa</h3>
+<p>Menu cerrado, factura simplificada y reserva de espacio. Sin complicaciones.</p>
+<a href="tel:646222977" class="btn btn-primary">Reservar espacio</a>
+</div>
+<div class="event-card fi fi-d3">
+<div class="event-icon-wrap">
+<svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+</div>
+<h3>Grupos y despedidas</h3>
+<p>Para despedidas de soltero/a, reuniones familiares o lo que se te ocurra. Cuentanos.</p>
+<a href="tel:646222977" class="btn btn-primary">Consultar grupos</a>
+</div>
+</div>
+</div>
+</section>
+<!-- OPINIONES - CAROUSEL -->
+<section class="reviews fi" id="opiniones">
+<div class="reviews-header">
+<div class="sec-header" style="margin-bottom:0">
+<span class="label">Lo que dice la gente</span>
+<h2>+400 opiniones reales</h2>
+</div>
+<div class="rating-block">
+<div class="score">4.7</div>
+<div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+<div class="count">Google Reviews</div>
+</div>
+</div>
+<div class="reviews-carousel-wrapper">
+<div class="reviews-carousel" id="reviewsCarousel">
+<!-- Original 6 reviews -->
+<div class="review-card">
+<div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+<p class="review-text">"La cocinera un 10 y los camareros muy buenos lo recomiendo mucho volveremos"</p>
+<div class="review-author"><div class="review-av">M</div><div><div class="review-name">Elisa Martinez</div><div class="review-date">hace 2 semanas</div></div></div>
+</div>
+<div class="review-card">
+<div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+<p class="review-text">"Buen sitio para comer, recomendable reservar o llegar pronto. Con menú del día incluso los fines de semana."
+</p>
+<div class="review-author"><div class="review-av">J</div><div><div class="review-name">Javier G.</div><div class="review-date">hace 11 meses</div></div></div>
+</div>
+<div class="review-card">
+<div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+<p class="review-text">"Super recomendable. De los mejores sitios de El ejido. Desayuno con buen jamón y café riquísimo, además de variedad en pan. Comida buenísima, el atún, pollo al curri, calamar, carnes..."</p>
+<div class="review-author"><div class="review-av">A</div><div><div class="review-name">Elvira Manzano</div><div class="review-date">hace 2 meses</div></div></div>
+</div>
+<div class="review-card">
+<div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+<p class="review-text">"Para mí, el mejor restaurante de El Ejido, tienen un menú por 14€ muy variado y buenísimo, esta vez me pedí el revuelto de boletus y la fritura de pesacado, postre tarta de bailetes y caramelo (aconsejada por Antonio) y como se aprecia en la foto, la cantidad es muy bien y calidad muy rica."</p>
+<div class="review-author"><div class="review-av">C</div><div><div class="review-name">Saray Paya</div><div class="review-date">hace 1 año</div></div></div>
+</div>
+<div class="review-card">
+<div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+<p class="review-text">"Muy buen servicio, personal amable, rápido y agradable. Un sitio muy acogedor y súper limpio. La comida es buenísima y presentada con mimo. Menú a 12 euros con ensalada, 1°,2°,postre,bebida, pan y café. Gran variedad de tapas clásicas y elaboradas."</p>
+<div class="review-author"><div class="review-av">S</div><div><div class="review-name">Balermeira</div><div class="review-date">hace 3 años</div></div></div>
+</div>
+<div class="review-card">
+<div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+<p class="review-text">"Comida y servicio excelentes, un descubrimiento absolutamente brillante. Estuve aquí dos días y sin duda volveré. Personal amable y comida exquisita. Es una visita obligada, vayan a donde va la gente local. No se arrepentirán."</p>
+<div class="review-author"><div class="review-av">P</div><div><div class="review-name">Karen Harley</div><div class="review-date">hace 11 meses</div></div></div>
+</div>
+<!-- Duplicate for seamless loop -->
+<div class="review-card">
+  <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+  <p class="review-text">"La cocinera un 10 y los camareros muy buenos lo recomiendo mucho volveremos"</p>
+  <div class="review-author"><div class="review-av">M</div><div><div class="review-name">Elisa Martinez</div><div class="review-date">hace 2 semanas</div></div></div>
+  </div>
+  <div class="review-card">
+  <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+  <p class="review-text">"Buen sitio para comer, recomendable reservar o llegar pronto. Con menú del día incluso los fines de semana."
+  </p>
+  <div class="review-author"><div class="review-av">J</div><div><div class="review-name">Javier G.</div><div class="review-date">hace 11 meses</div></div></div>
+  </div>
+  <div class="review-card">
+  <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+  <p class="review-text">"Super recomendable. De los mejores sitios de El ejido. Desayuno con buen jamón y café riquísimo, además de variedad en pan. Comida buenísima, el atún, pollo al curri, calamar, carnes..."</p>
+  <div class="review-author"><div class="review-av">A</div><div><div class="review-name">Elvira Manzano</div><div class="review-date">hace 2 meses</div></div></div>
+  </div>
+  <div class="review-card">
+  <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+  <p class="review-text">"Para mí, el mejor restaurante de El Ejido, tienen un menú por 14€ muy variado y buenísimo, esta vez me pedí el revuelto de boletus y la fritura de pesacado, postre tarta de bailetes y caramelo (aconsejada por Antonio) y como se aprecia en la foto, la cantidad es muy bien y calidad muy rica."</p>
+  <div class="review-author"><div class="review-av">C</div><div><div class="review-name">Saray Paya</div><div class="review-date">hace 1 año</div></div></div>
+  </div>
+  <div class="review-card">
+  <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+  <p class="review-text">"Muy buen servicio, personal amable, rápido y agradable. Un sitio muy acogedor y súper limpio. La comida es buenísima y presentada con mimo. Menú a 12 euros con ensalada, 1°,2°,postre,bebida, pan y café. Gran variedad de tapas clásicas y elaboradas."</p>
+  <div class="review-author"><div class="review-av">S</div><div><div class="review-name">Balermeira</div><div class="review-date">hace 3 años</div></div></div>
+  </div>
+  <div class="review-card">
+  <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+  <p class="review-text">"Comida y servicio excelentes, un descubrimiento absolutamente brillante. Estuve aquí dos días y sin duda volveré. Personal amable y comida exquisita. Es una visita obligada, vayan a donde va la gente local. No se arrepentirán."</p>
+  <div class="review-author"><div class="review-av">P</div><div><div class="review-name">Karen Harley</div><div class="review-date">hace 11 meses</div></div></div>
+  </div>
+</div>
+</div>
+<div class="carousel-nav">
+<button class="carousel-dot active" data-index="0"></button>
+<button class="carousel-dot" data-index="1"></button>
+<button class="carousel-dot" data-index="2"></button>
+<button class="carousel-dot" data-index="3"></button>
+</div>
+</section>
+<!-- CTA -->
+<section class="cta-block fi">
+<div class="container-sm">
+<span class="label">Sin esperas</span>
+<h2>A que esperas para venir?</h2>
+<p>Los fines de semana se llenan. Reserva ahora y asegura tu mesa.</p>
+<div class="cta-urgency">
+<div class="urg-item"><span class="urg-dot"></span>Fines de semana con lista de espera</div>
+<div class="urg-item"><span class="urg-dot"></span>Plazas de terraza limitadas</div>
+<div class="urg-item"><span class="urg-dot"></span>Grupos: reserva con antelacion</div>
+</div>
+<div class="cta-actions">
+<a href="tel:646222977" class="btn btn-white">Llamar ahora — 646 22 29 77</a>
+<a href="https://wa.me/34646222977?text=Hola,%20quiero%20reservar%20una%20mesa%20en%20La%20Roca" class="btn btn-wa" target="_blank">WhatsApp</a>
+</div>
+</div>
+</section>
+<!-- HORARIO -->
+<section class="horario fi" id="horario">
+<div class="container">
+<div class="sec-header center">
+<span class="label">Cuando estamos</span>
+<h2>Horario</h2>
+</div>
+<div class="horario-grid">
+<div class="hora-card" id="h-lun"><div><div class="hora-day">Lunes</div><div class="hora-hours">13:00 – 16:30</div></div><span class="hora-closed">Solo mediodia</span></div>
+<div class="hora-card" id="h-mar"><div><div class="hora-day">Martes</div><div class="hora-hours">13:00 – 16:30 / 20:00 – 23:30</div></div></div>
+<div class="hora-card" id="h-mie"><div><div class="hora-day">Miercoles</div><div class="hora-hours">13:00 – 16:30 / 20:00 – 23:30</div></div></div>
+<div class="hora-card" id="h-jue"><div><div class="hora-day">Jueves</div><div class="hora-hours">13:00 – 16:30 / 20:00 – 23:30</div></div></div>
+<div class="hora-card" id="h-vie"><div><div class="hora-day">Viernes</div><div class="hora-hours">13:00 – 16:30 / 20:00 – 00:00</div></div></div>
+<div class="hora-card" id="h-sab"><div><div class="hora-day">Sabado</div><div class="hora-hours">13:00 – 16:30 / 20:00 – 00:00</div></div></div>
+<div class="hora-card" id="h-dom"><div><div class="hora-day">Domingo</div><div class="hora-hours">13:00 – 17:00</div></div><span class="hora-closed">Solo mediodia</span></div>
+</div>
+<p style="text-align:center; margin-top:1.5rem; font-size:0.8rem; color:var(--muted);">Horarios pueden variar en festivos. Confirma llamando al <a href="tel:646222977" style="color:var(--sky-deep)">646 22 29 77</a></p>
+</div>
+</section>
+<!-- UBICACION -->
+<section class="location fi" id="contacto">
+<div class="container">
+<div class="sec-header">
+<span class="label">Donde estamos</span>
+<h2>Ven a vernos</h2>
+</div>
+<div class="location-grid">
+<div class="map-frame">
+<iframe
+src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3202!2d-2.8147!3d36.7762!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sC.%20Madrid%2C%205%2C%2004700%20El%20Ejido!5e0!3m2!1ses!2ses!4v1710000000000"
+allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+title="Gastrobar La Roca El Ejido">
+</iframe>
+</div>
+<div>
+<div class="contact-list">
+<div class="c-item">
+<div class="c-icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+<div><div class="c-label">Direccion</div><div class="c-val">C. Madrid, 5 · 04700 El Ejido, Almeria</div></div>
+</div>
+<div class="c-item">
+<div class="c-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 11.6 19c-3.09-2-5.71-4.67-7.6-7.6A19.79 19.79 0 0 1 1.08 4.18 2 2 0 0 1 3.05 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.09 9.91a16 16 0 0 0 7 7l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+<div><div class="c-label">Telefono</div><div class="c-val"><a href="tel:646222977">646 22 29 77</a></div></div>
+</div>
+<div class="c-item">
+<div class="c-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+<div><div class="c-label">WhatsApp</div><div class="c-val"><a href="https://wa.me/34646222977" target="_blank">Escribir por WhatsApp</a></div></div>
+</div>
+<div class="c-item">
+<div class="c-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+<div><div class="c-label">Hoy abierto</div><div class="c-val">13:00 – 16:30 · 20:00 – 23:30</div></div>
+</div>
+</div>
+<div class="contact-actions">
+<a href="https://maps.google.com/?q=C.+Madrid,+5,+04700+El+Ejido" target="_blank" class="btn btn-primary">Como llegar</a>
+<a href="https://wa.me/34646222977?text=Hola,%20quiero%20reservar%20una%20mesa" target="_blank" class="btn btn-wa">WhatsApp</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- REDES -->
+<section class="social fi">
+<div class="container">
+<div class="sec-header center">
+<span class="label">@larocagastrobar</span>
+<h2>Siguenos en Instagram</h2>
+<p>Platos del dia, momentos en terraza y lo que pasa entre bambalinas.</p>
+</div>
+<div class="social-feed">
+<div class="soc-post"><img src="https://res.cloudinary.com/dvo82wjih/image/upload/v1774379769/AF1QipPPhgxnxygi4JLfIDw8VaRsanyGGv_b7FkStLmO_s680-w680-h510-rw_jdmpbx.webp" alt="Instagram La Roca"><div class="soc-overlay"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+<div class="soc-post"><img src="https://res.cloudinary.com/dvo82wjih/image/upload/v1774379799/AHVAwerap2CGVTFqLjbnTCzG4-xedmuxFMVJnvmJKycsdFz53kfo84cvJktnXRPSK1h8LiJUYuJNDO7tGC9qgGE2V9P2JpiJUVjVmAm0sXCo0MQJuis_k-VlMTTwKXVU-6fR1F_h5XJ1eQ_s680-w680-h510-rw_wuscgz.webp" alt="Instagram La Roca"><div class="soc-overlay"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+<div class="soc-post"><img src="https://res.cloudinary.com/dvo82wjih/image/upload/v1774379849/AF1QipOsEbRqLxnNVvvD-Q5ENqPh33urGODxHmzPFGnG_s680-w680-h510-rw_fpnnqw.webp" alt="Instagram La Roca"><div class="soc-overlay"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+<div class="soc-post"><img src="https://res.cloudinary.com/dvo82wjih/image/upload/v1774379859/AF1QipMx1otLY30aAuEDalKu4FcolnBVQ2XwDAENzHYV_s680-w680-h510-rw_vumfwl.webp" alt="Instagram La Roca"><div class="soc-overlay"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+</div>
+<div style="text-align:center"><a href="https://www.instagram.com/larocagastrobar/" target="_blank" class="btn btn-outline">Ver perfil de Instagram</a></div>
+</div>
+</section>
+<!-- FAQ -->
+<section class="faq fi" id="faq">
+<div class="container">
+<div class="sec-header center">
+<span class="label">Preguntas frecuentes</span>
+<h2>Lo que nos preguntan</h2>
+</div>
+<div class="faq-wrap">
+<div class="faq-item">
+<button class="faq-q" onclick="faq(this)">Hay que reservar mesa? <span class="faq-ico">+</span></button>
+<div class="faq-a"><p>Entre semana no suele ser necesario, aunque recomendamos llamar para asegurarte. Los fines de semana y festivos si aconsejamos reservar con antelacion ya que nos llenamos. Reserva llamando al 646 22 29 77.</p></div>
+</div>
+<div class="faq-item">
+<button class="faq-q" onclick="faq(this)">Se puede ir sin reserva previa? <span class="faq-ico">+</span></button>
+<div class="faq-a"><p>Si, siempre que haya mesa disponible. Entre semana solemos tener hueco. Pero si quieres asegurar tu sitio, especialmente en terraza, lo mejor es llamarnos antes.</p></div>
+</div>
+<div class="faq-item">
+<button class="faq-q" onclick="faq(this)">Teneis terraza? <span class="faq-ico">+</span></button>
+<div class="faq-a"><p>Si, tenemos terraza exterior. Es uno de los rincones mas valorados del local, especialmente en primavera y verano. Te recomendamos reservarla con tiempo ya que se llena rapido.</p></div>
+</div>
+<div class="faq-item">
+<button class="faq-q" onclick="faq(this)">Aceptais grupos grandes? <span class="faq-ico">+</span></button>
+<div class="faq-a"><p>Por supuesto. Organizamos comidas para grupos a partir de 8 personas con menu cerrado, decoracion especial y reserva de espacio. Llamanos o escribenos por WhatsApp.</p></div>
+</div>
+<div class="faq-item">
+<button class="faq-q" onclick="faq(this)">Teneis menu del dia? <span class="faq-ico">+</span></button>
+<div class="faq-a"><p>Si, ofrecemos menu del dia de lunes a viernes en el servicio de mediodia. Llamanos para conocer el menu antes de venir: 646 22 29 77.</p></div>
+</div>
+</div>
+</div>
+</section>
+<!-- SEO LOCAL -->
+<section class="seo fi">
+<div class="seo-inner">
+<span class="label" style="justify-content:center;display:flex;margin-bottom:0.8rem">Gastrobar en El Ejido · Almeria</span>
+<h2>El lugar donde comer bien en El Ejido</h2>
+<p>Gastrobar La Roca es uno de los restaurantes mas valorados de El Ejido, Almeria, con mas de 400 resenas y una valoracion de 4.7 estrellas en Google. Somos el gastrobar de referencia en el centro de El Ejido para tapas, brasa, mariscos y celebraciones.</p>
+<p>Si buscas <strong>donde comer en El Ejido</strong>, un restaurante para grupos, terraza en El Ejido o simplemente una buena tapa con cerveza, La Roca es tu sitio. Cocina honesta, producto fresco y un ambiente que te hace quedarte mas de lo que pensabas.</p>
+<div class="seo-tags">
+<span class="seo-tag">Gastrobar El Ejido</span>
+<span class="seo-tag">Restaurante El Ejido</span>
+<span class="seo-tag">Donde comer El Ejido</span>
+<span class="seo-tag">Tapas El Ejido Almeria</span>
+<span class="seo-tag">Terraza El Ejido</span>
+<span class="seo-tag">Grupos El Ejido</span>
+<span class="seo-tag">Brasa El Ejido</span>
+<span class="seo-tag">Mariscos El Ejido</span>
+<span class="seo-tag">Menu del dia El Ejido</span>
+</div>
+</div>
+</section>
+<!-- FOOTER -->
+<footer>
+<div class="container">
+<div class="footer-grid">
+<div class="footer-brand">
+<span class="footer-logo">Gastrobar La <span>Roca</span></span>
+<p>Gastrobar de referencia en El Ejido. Producto fresco, terraza y buen ambiente desde el primer dia.</p>
+</div>
+<div class="footer-col">
+<h4>Carta</h4>
+<ul>
+<li><a href="#carta">De la Huerta</a></li>
+<li><a href="#carta">Para Picar</a></li>
+<li><a href="#carta">A la Brasa</a></li>
+<li><a href="#carta">De la Mar</a></li>
+<li><a href="#carta">Arroces</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h4>El local</h4>
+<ul>
+<li><a href="#experiencia">Ambiente</a></li>
+<li><a href="#galeria">Galeria</a></li>
+<li><a href="#eventos">Grupos</a></li>
+<li><a href="#opiniones">Resenas</a></li>
+<li><a href="#faq">FAQ</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h4>Contacto</h4>
+<ul>
+<li><a href="tel:646222977">646 22 29 77</a></li>
+<li><a href="https://wa.me/34646222977" target="_blank">WhatsApp</a></li>
+<li>C. Madrid, 5</li>
+<li>04700 El Ejido</li>
+<li>Almeria</li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
+<p>2026 Gastrobar La Roca · El Ejido, Almeria</p>
+<p>Los precios incluyen IVA</p>
+</div>
+</div>
+</footer>
+<!-- FLOATING (desktop) -->
+<div class="float-bar">
+<a href="tel:646222977" class="fb fb-r">Llamar — 646 22 29 77</a>
+<a href="https://wa.me/34646222977?text=Hola,%20quiero%20reservar" target="_blank" class="fb fb-w">WhatsApp · Reservar</a>
+</div>
+<!-- MOBILE BAR -->
+<div class="mobile-bar">
+<a href="tel:646222977" class="mb-c">Llamar</a>
+<a href="https://wa.me/34646222977?text=Hola,%20quiero%20reservar" target="_blank" class="mb-w">Reservar</a>
+</div>
+<script>
+// Nav scroll
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 60));
+// Menu tabs
+function tab(id, btn) {
+document.querySelectorAll('.menu-panel').forEach(p => p.classList.remove('active'));
+document.querySelectorAll('.menu-tab').forEach(b => b.classList.remove('active'));
+document.getElementById('p-' + id).classList.add('active');
+btn.classList.add('active');
+}
+// FAQ
+function faq(btn) {
+const item = btn.closest('.faq-item');
+const open = item.classList.contains('open');
+document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+if (!open) item.classList.add('open');
+}
+// Fade in with stagger
+const obs = new IntersectionObserver(entries => {
+entries.forEach(e => { 
+if (e.isIntersecting) {
+e.target.classList.add('vis');
+obs.unobserve(e.target);
+}
+});
+}, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+document.querySelectorAll('.fi').forEach(el => obs.observe(el));
+// Today highlight
+const days = ['h-dom','h-lun','h-mar','h-mie','h-jue','h-vie','h-sab'];
+const todayId = days[new Date().getDay()];
+const todayCard = document.getElementById(todayId);
+if (todayCard) {
+todayCard.classList.add('today');
+const label = todayCard.querySelector('.hora-day');
+if (label) label.textContent += ' — Hoy';
+const badge = document.createElement('span');
+badge.className = 'hora-open';
+badge.textContent = 'Abierto';
+todayCard.appendChild(badge);
+}
+// Reviews Carousel
+const carousel = document.getElementById('reviewsCarousel');
+const dots = document.querySelectorAll('.carousel-dot');
+let currentDot = 0;
+
+function updateDots() {
+if (!carousel) return;
+const cardWidth = 320 + 24;
+const scrollPos = Math.abs(parseFloat(getComputedStyle(carousel).transform.split(',')[4]) || 0);
+const newIndex = Math.floor(scrollPos / cardWidth) % 4;
+if (newIndex !== currentDot && newIndex < 4) {
+dots.forEach((d, i) => d.classList.toggle('active', i === newIndex));
+currentDot = newIndex;
+}
+}
+
+setInterval(updateDots, 500);
+
+carousel.addEventListener('mouseenter', () => {
+carousel.style.animationPlayState = 'paused';
+});
+carousel.addEventListener('mouseleave', () => {
+carousel.style.animationPlayState = 'running';
+});
+
+let touchStartX = 0;
+carousel.addEventListener('touchstart', e => {
+touchStartX = e.changedTouches[0].screenX;
+carousel.style.animationPlayState = 'paused';
+});
+carousel.addEventListener('touchend', e => {
+carousel.style.animationPlayState = 'running';
+});
+
+// Smooth reveal on scroll
+const revealElements = document.querySelectorAll('.why-card, .spec-card, .event-card, .menu-item');
+const revealObs = new IntersectionObserver((entries) => {
+entries.forEach(entry => {
+if (entry.isIntersecting) {
+entry.target.style.opacity = '1';
+entry.target.style.transform = 'translateY(0)';
+}
+});
+}, { threshold: 0.1 });
+
+revealElements.forEach(el => {
+el.style.opacity = '0';
+el.style.transform = 'translateY(20px)';
+el.style.transition = 'all 0.5s cubic-bezier(0.4, 0, 0.2, 1)';
+revealObs.observe(el);
+});
+</script>
+</body>
+</html>
